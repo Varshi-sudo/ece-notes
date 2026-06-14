@@ -1,0 +1,6 @@
+- installed Brave browser
+- installed Git 
+- Created Account in Github
+- Created Repo
+- Gate Prep
+- Mit Opencourseware notes
